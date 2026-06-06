@@ -33,7 +33,6 @@ export async function getBlizzardToken(): Promise<string> {
   token = data.access_token;
   expiresAt = now + (data.expires_in - 60) * 1000;
 
-  console.log({ token });
   return token as string;
 }
 
@@ -42,8 +41,6 @@ export async function blizzardFetch<T>(url: string, token: string) {
   const resp = await fetch(fetchUrl, {
     headers: { Authorization: `Bearer ${token}` },
   });
-
-  console.log({ resp });
 
   if (!resp.ok) return null;
   return resp.json() as T;

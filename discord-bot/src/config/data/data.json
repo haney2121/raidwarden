@@ -20,6 +20,12 @@
         "announcementChannelId": "1459797728585453743",
         "mode": "normal"
       }
+    },
+    "default": {
+      "realm": "dreamscythe",
+      "namespace": "profile-classicann-us",
+      "announcementChannelId": "1459797578471309511",
+      "mode": "normal"
     }
   }
 }

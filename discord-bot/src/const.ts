@@ -2,7 +2,7 @@ export const namespaceMap = {
   "profile-us": "Retail",
   "profile-classic-us": "Progression",
   "profile-classic1x-us": "Classic Era/SOD",
-  "profile-tbc-us": "The Burning Crusade",
+  "profile-classicann-us": "The Burning Crusade",
 } as const;
 
 export const NAMESPACES = {

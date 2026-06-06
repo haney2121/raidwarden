@@ -30,7 +30,6 @@ export async function getCharacterMedia(
     apiConfig.namespace
   }&locale=${LOCALE}`;
 
-  console.log({ url });
   return blizzardFetch<CharacterProfileMedia>(url, token);
 }
 

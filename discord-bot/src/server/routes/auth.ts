@@ -4,13 +4,12 @@ const router: Router = Router();
 
 // Return session info
 router.get("/session", (req, res) => {
-  console.log({req: req.session})
   if (!req.session.guilds) {
     return res.status(401).json({ error: "Not logged in" });
   }
 
   res.json({
-    user: req.session.user ?? null,   // optionally save user info in session
+    user: req.session.user ?? null, // optionally save user info in session
     guilds: req.session.guilds,
   });
 });
@@ -25,7 +24,7 @@ router.get("/callback", async (req, res) => {
     grant_type: "authorization_code",
     code,
     redirect_uri: process.env.DISCORD_REDIRECT_URI!,
-    scope: "identify guilds"
+    scope: "identify guilds",
   });
 
   const tokenRes = await fetch("https://discord.com/api/oauth2/token", {
@@ -38,13 +37,12 @@ router.get("/callback", async (req, res) => {
 
   // Get user guilds
   const guildsRes = await fetch("https://discord.com/api/users/@me/guilds", {
-    headers: { Authorization: `Bearer ${accessToken}` }
+    headers: { Authorization: `Bearer ${accessToken}` },
   });
   const guilds = await guildsRes.json();
 
   // Return guilds & access token
   res.json({ guilds, accessToken });
 });
-
 
 export default router;

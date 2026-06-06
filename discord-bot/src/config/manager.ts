@@ -42,20 +42,16 @@ export class ConfigManager {
     const guild = this.config[guildId];
     if (!guild) return null;
 
-    let base: Partial<ChannelConfig> = { ...guild.default };
+    const channel = channelId ? guild.channels?.[channelId] : undefined;
 
-    if (!channelId || !guild.channels?.[channelId]) {
-      return Object.keys(base).length > 0 ? base : null;
+    let resolved: Partial<ChannelConfig> = {};
+
+    if (channel) {
+      resolved = { ...channel };
+    } else {
+      resolved = guild.default ? { ...guild.default } : {};
     }
 
-    const channel = guild.channels[channelId];
-
-    if (channel.inheritsFrom) {
-      const parent = guild.channels[channel.inheritsFrom];
-      if (parent) base = { ...base, ...parent };
-    }
-
-    const resolved: Partial<ChannelConfig> = { ...base, ...channel };
     return Object.keys(resolved).length > 0 ? resolved : null;
   }
 

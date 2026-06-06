@@ -1,4 +1,4 @@
-const BASE_URL = 'https://raid-helper.dev/api';
+const BASE_URL = "https://raid-helper.xyz/api";
 
 export async function raidHelperFetch<T>(url: string): Promise<T | null> {
   const resp = await fetch(url);
