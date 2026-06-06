@@ -1,0 +1,25 @@
+{
+  "1280690240729645056": {
+    "channels": {
+      "1459797578471309511": {
+        "realm": "dreamscythe",
+        "namespace": "profile-classicann-us",
+        "announcementChannelId": "1459797578471309511",
+        "mode": "normal"
+      },
+      "1460072371993055427": {
+        "realm": "dreamscythe",
+        "namespace": "profile-classicann-us",
+        "announcementChannelId": "1460072371993055427",
+        "mode": "signup",
+        "inheritsFrom": "1459797578471309511"
+      },
+      "1459797728585453743": {
+        "realm": "galakras",
+        "namespace": "profile-classic-us",
+        "announcementChannelId": "1459797728585453743",
+        "mode": "normal"
+      }
+    }
+  }
+}

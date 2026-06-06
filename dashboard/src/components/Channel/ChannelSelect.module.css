@@ -1,0 +1,34 @@
+.wrapper {
+    margin: 1rem 0;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .label {
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #ccc;
+  }
+  
+  .select {
+    background-color: #1f1f1f;
+    color: #fff;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 0.5rem;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .select:focus {
+    border-color: #5865f2; /* Discord blurple */
+    box-shadow: 0 0 0 2px rgba(88, 101, 242, 0.4);
+  }
+  
+  .loading {
+    font-size: 0.85rem;
+    color: #888;
+  }
+  

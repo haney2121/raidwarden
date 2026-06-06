@@ -1,0 +1,141 @@
+.header {
+  background-color: #1f2937; /* gray-800 */
+  border-bottom: 1px solid #374151; /* border-gray-700 */
+}
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+.left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  background: linear-gradient(to right, #facc15, #f97316);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.icon {
+  width: 2rem;
+  height: 2rem;
+  color: #facc15;
+}
+.right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.userDropdown {
+  position: relative;
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s;
+}
+
+.userInfo:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+.avatar {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 9999px;
+}
+.userText p:first-child {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #ffffff;
+}
+.userText p:last-child {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+.signOutButton {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  background-color: #dc2626;
+  color: white;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s;
+  cursor: pointer;
+}
+.signOutButton:hover {
+  background-color: #b91c1c;
+}
+.signOutIcon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.chevron {
+  width: 1rem;
+  height: 1rem;
+  color: #9ca3af;
+  transition: transform 0.2s;
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+.dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 0.5rem;
+  background-color: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  min-width: 200px;
+  z-index: 50;
+}
+
+.dropdownItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  color: #ffffff;
+  background: none;
+  border: none;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-size: 0.875rem;
+}
+
+.dropdownItem:hover {
+  background-color: #374151;
+}
+
+.dropdownIcon {
+  width: 1rem;
+  height: 1rem;
+  color: #9ca3af;
+}
+
+.dropdownDivider {
+  height: 1px;
+  background-color: #374151;
+  margin: 0.25rem 0;
+}

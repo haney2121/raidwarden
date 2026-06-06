@@ -1,0 +1,118 @@
+/* Login.module.css */
+
+.page {
+    min-height: 100vh;
+    background-color: #1f2937; /* gray-900 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem; /* px-4 */
+  }
+  
+  .centeredCard {
+    max-width: 28rem; /* max-w-md */
+    width: 100%;
+  }
+  
+  .header {
+    text-align: center;
+    margin-bottom: 2rem; /* mb-8 */
+  }
+  
+  .headerIcons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem; /* space-x-3 */
+    margin-bottom: 1rem; /* mb-4 */
+  }
+  
+  .title {
+    font-size: 1.875rem; /* text-3xl */
+    font-weight: 700; /* font-bold */
+    background: linear-gradient(to right, #facc15, #f97316); /* from-yellow-400 to-orange-500 */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .subText {
+    color: #9ca3af; /* text-gray-400 */
+  }
+  
+  .card {
+    background-color: #1f2937; /* gray-800 */
+    border-radius: 0.5rem; /* rounded-lg */
+    padding: 2rem; /* p-8 */
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05); /* shadow-lg */
+    border: 1px solid #374151; /* border-gray-700 */
+  }
+  
+  .cardHeader {
+    text-align: center;
+    margin-bottom: 1.5rem; /* mb-6 */
+  }
+  
+  .cardHeader h2 {
+    font-size: 1.5rem; /* text-2xl */
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 0.5rem; /* mb-2 */
+  }
+  
+  .cardHeader p {
+    color: #9ca3af; /* text-gray-400 */
+  }
+  
+  .button {
+    width: 100%;
+    background-color: #2563eb; /* bg-blue-600 */
+    color: #ffffff;
+    font-weight: 500; /* font-medium */
+    padding: 0.75rem 1rem; /* py-3 px-4 */
+    border-radius: 0.5rem; /* rounded-lg */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem; /* space-x-3 */
+    margin-bottom: 1.5rem; /* mb-6 */
+    transition: background-color 0.2s;
+    cursor: pointer;
+  }
+  
+  .button:hover {
+    background-color: #1d4ed8; /* hover:bg-blue-700 */
+  }
+  
+  .button:disabled {
+    background-color: #1e40af; /* disabled:bg-blue-800 */
+    cursor: not-allowed;
+  }
+  
+  .feature {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: #d1d5db; /* text-gray-300 */
+    font-size: 0.875rem; /* text-sm */
+  }
+  
+  .footer {
+    text-align: center;
+    margin-top: 2rem;
+    color: #6b7280; /* text-gray-500 */
+    font-size: 0.875rem; /* text-sm */
+  }
+  
+  .spinner {
+    animation: spin 1s linear infinite;
+    border-radius: 9999px;
+    height: 3rem; /* h-12 */
+    width: 3rem; /* w-12 */
+    border-bottom: 2px solid #3b82f6; /* border-blue-500 */
+    margin: 0 auto 1rem auto; /* mx-auto mb-4 */
+  }
+  
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+  

@@ -1,0 +1,34 @@
+Features:
+  - Server Configurations:
+      - This will give our bot the setup needed for the wow APIs. Due to blizzard different namespaces.
+        - Server setup
+        - 1 config
+        - Channel setup
+        - multi config for each possible namespace
+        - mop
+        - tbc
+        - classic
+  - Character Lookup:
+      - Server
+        - User will not be able to /character on any other channel unless a default setup is created
+      - Channel
+        - User will be able to do /character with that channels config only
+  - Raid Signup Warning:
+      - Delcare a roster per config
+        - Channel and Roster
+        - 10, 25, and 40 man rosters
+        - options of copy to 25 and 40 from prior.
+        - ex
+        - #ssc-mag-signup - setup roster to be channel and roster, if no roster default to server roster. 10man 25man 40man rosters
+  - User Configurations:
+      - Allows user to setup their discord name and character/classes.
+        - this functionally will help with gearscore feature, if the name does not exist as a character we can do a simple lookup by their discord user configuration.
+        - will be a challenge to use this. Channels would need to be setup on server join to require the user to configure before assigning a role.
+        - Once the user completes this functionally, we can assign proper roles
+  - Gearscore Checks:
+      - Uses 3rd party signups to loop over signsup based on their name
+        - Returns back player undergeared for content
+        - Returns back failed lookups due to improper name
+      - Bot will recieve the message
+      - Bot will check the details for the user with channel/server config
+      - Bot will keep total list of users, under raid requirement ilvl

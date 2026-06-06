@@ -1,0 +1,19 @@
+{
+  "name": "discord-project",
+  "private": true,
+  "scripts": {
+    "dev:bot": "pnpm --filter discord-bot dev",
+    "dev:dashboard": "pnpm --filter dashboard dev",
+    "deploy:commands": "pnpm --filter discord-bot deploy:commands",
+    "dev": "concurrently --names \"BOT,DASH\" -c \"cyan,magenta\" \"pnpm --filter discord-bot dev\" \"pnpm --filter dashboard dev\""
+  },
+  "dependencies": {
+    "react": "19.1.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "eslint": "^9.36.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}

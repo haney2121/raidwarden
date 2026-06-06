@@ -1,0 +1,19 @@
+.card {
+    background-color: #1f2937;
+    border: 1px solid #374151;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  .name {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #facc15;
+    margin-bottom: 0.5rem;
+  }
+  .info {
+    font-size: 0.875rem;
+    color: #d1d5db;
+    margin-bottom: 0.25rem;
+  }
+  

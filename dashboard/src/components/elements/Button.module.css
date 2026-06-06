@@ -1,0 +1,39 @@
+.button {
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 500;
+    border-radius: 6px;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.1s ease;
+    border: none;
+  }
+  
+  .button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+  
+  .button:hover:not(:disabled) {
+    transform: translateY(-1px);
+  }
+  
+  .primary {
+    background-color: #5865f2; /* Discord blurple */
+    color: white;
+  }
+  
+  .primary:hover:not(:disabled) {
+    background-color: #4752c4;
+  }
+  
+  .secondary {
+    background-color: #f2f3f5;
+    color: #2c2f33;
+    border: 1px solid #d1d5db;
+  }
+  
+  .secondary:hover:not(:disabled) {
+    background-color: #e3e5e8;
+  }
+  

@@ -1,0 +1,28 @@
+.card {
+    padding: 1.5rem;
+    margin: 1rem 0;
+    border-radius: 12px;
+    background-color: #1e1e2f;
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    transition: transform 0.2s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-3px);
+  }
+  
+  .card h2 {
+    margin-bottom: 0.75rem;
+    font-size: 1.25rem;
+  }
+  
+  .card ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .card li {
+    margin-bottom: 0.5rem;
+  }
+  

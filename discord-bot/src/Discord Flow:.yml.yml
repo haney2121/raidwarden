@@ -1,0 +1,28 @@
+Discord Flow:
+  - user will be able to configure the bot via /config
+    - /config [realm] [namespace] [channel] optional, no channel default to server
+  - user will be able to search character via config either per channel or per server config if no channel one is present
+    - /character [name]
+  - admin will be able to clear channels message in bulk in a channel
+    - /clear [number]
+
+Dashboard Flow:
+  - home page
+    - will have a list of all the discords servers the user is in
+# options
+# header
+#  - logo
+#  - title
+#  - select game namespace from dropdown
+#  - invite button
+#  - user info (name, image, discord account)
+#  - sign out button
+# main
+#  - quick actions
+#  - guild list
+#  - character list
+#  - message list
+#  - user list
+#  - role list
+#  - channel list
+#  - character list
